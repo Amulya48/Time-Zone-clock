@@ -1,0 +1,24 @@
+body {
+    background: #0a0a0a;
+    color: #00ffcc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.clock {
+    text-align: center;
+}
+
+#time {
+    font-size: 60px;
+    letter-spacing: 3px;
+}
+
+#date {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #ffffff;
+}
